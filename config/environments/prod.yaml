@@ -1,0 +1,24 @@
+web:
+  base_url: "https://example.com"
+  headless: true
+  browser: "chromium"
+  slow_mo_ms: 0
+
+api:
+  base_url: "https://reqres.in/api"
+  timeout_sec: 10
+
+mobile:
+  platformName: "Android"
+  deviceName: "Android Device"
+  appPackage: "com.example.android"
+  appActivity: "com.example.android.MainActivity"
+  automationName: "UiAutomator2"
+  server_url: "http://127.0.0.1:4723"
+
+aws:
+  region: "us-east-1"
+  s3_bucket: "your-artifacts-bucket-name"
+  sns_topic_arn: "arn:aws:sns:us-east-1:123456789012:qa-test-runs"
+  dynamodb_table: "test-run-records"
+  use_secrets_manager: true
